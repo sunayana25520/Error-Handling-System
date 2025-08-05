@@ -1,0 +1,16 @@
+[package]
+name = "error_handling"
+version = "1.0.0"
+authors = []
+
+[addresses]
+proj_addr="0xde6bea6439ef1cafc17f2fdfe495a60cd5deb9ee7e940396a05f2931c8b80a67"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
